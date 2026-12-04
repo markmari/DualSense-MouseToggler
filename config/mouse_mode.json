@@ -1,0 +1,34 @@
+{
+  "toggle_chord": ["CREATE", "OPTIONS"],
+  "virtual_keyboard": {
+    "provider": "WINDOWS_OSK"
+  },
+  "cursor": {
+    "stick": "LEFT",
+    "deadzone": 0.12,
+    "max_speed_px_per_sec": 1400,
+    "acceleration_curve": 1.6
+  },
+  "scroll": {
+    "stick": "RIGHT",
+    "deadzone": 0.18,
+    "speed": 15
+  },
+  "led_feedback": {
+    "enabled": true,
+    "mouse_mode_rgb": [0, 220, 255]
+  },
+  "bindings": {
+    "TOUCHPAD_CLICK": "OPEN_VIRTUAL_KEYBOARD",
+    "CROSS": "MOUSE_LEFT",
+    "R2": "MOUSE_LEFT",
+    "CIRCLE": "MOUSE_RIGHT",
+    "L2": "MOUSE_RIGHT",
+    "TRIANGLE": "KEY_RETURN",
+    "SQUARE": "KEY_ESCAPE",
+    "DPAD_UP": "KEY_UP",
+    "DPAD_DOWN": "KEY_DOWN",
+    "DPAD_LEFT": "KEY_LEFT",
+    "DPAD_RIGHT": "KEY_RIGHT"
+  }
+}

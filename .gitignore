@@ -1,0 +1,30 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# CMake local user presets (Visual Studio)
+CMakeUserPresets.json
+
+# Compilati e file oggetto
+*.exe
+*.dll
+*.so
+*.dylib
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+*.vcxproj*
+*.sln
+*.user
+*.suo
+
+# macOS / Linux
+.DS_Store
